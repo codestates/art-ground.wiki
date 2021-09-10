@@ -1,4 +1,44 @@
-# To Do
+### 1. 프로그램 버전 통일
+
+—아래 버전으로 통일—
+
+node 14.17.5 LTS /  npm 6.14.14
+
+### 2. 커밋 규칙
+
+아래 링크 내용 참고
+
+[https://richone.tistory.com/26](https://richone.tistory.com/26)
+
+### 3. **PR 형식**
+
+- [Client] / #88 / edit: readme
+
+### 4. **Issue 형식**
+
+- [title] / body
+- Issue Card
+- Issue Card Title 형식 : [Task] 태스크 내용 / assignee 이름
+> 
+
+![https://user-images.githubusercontent.com/46562138/93300785-697bdd80-f832-11ea-8705-71b9a538373b.png](https://user-images.githubusercontent.com/46562138/93300785-697bdd80-f832-11ea-8705-71b9a538373b.png)
+
+### 5. **branch 이름 형식 -**
+
+- feat / login
+- fix / readme
+- [참고 자료](https://hyeran-story.tistory.com/99)
+
+### 6. **변수 이름 - Camel-case**
+
+- clientLogin
+
+### 7. **파일 & 생성자 이름 - Pascal-case**
+
+- ClientSide
+
+
+### 8. 팀 운영 규칙
 
 - [x]  의사소통 규칙
 - 회의 지각 시(회의 시작 10분 후부터를 기준으로) 단체 디스코드 서버에 반성문 50자 내외 작성

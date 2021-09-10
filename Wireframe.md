@@ -1,1 +1,1 @@
-Wireframe
+Wireframe: https://miro.com/app/board/o9J_ly-iHUg=/ (miro링크)

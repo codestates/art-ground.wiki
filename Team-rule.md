@@ -21,7 +21,7 @@ node 14.17.5 LTS /  npm 6.14.14
 - Issue Card Title 형식 : [Task] 태스크 내용 / assignee 이름
 > 
 
-![https://user-images.githubusercontent.com/46562138/93300785-697bdd80-f832-11ea-8705-71b9a538373b.png](https://user-images.githubusercontent.com/46562138/93300785-697bdd80-f832-11ea-8705-71b9a538373b.png)
+
 
 ### 5. **branch 이름 형식 -**
 

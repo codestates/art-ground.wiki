@@ -25,8 +25,8 @@ node 14.17.5 LTS /  npm 6.14.14
 
 ### 5. **branch 이름 형식 -**
 
+- dev
 - feat / login
-- fix / readme
 - [참고 자료](https://hyeran-story.tistory.com/99)
 
 ### 6. **변수 이름 - Camel-case**

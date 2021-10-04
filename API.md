@@ -1,7 +1,7 @@
-api
+# **API DOCS**
 
 https://art-ground.gitbook.io/art-ground/
-배포 주소 전부 바꿔야 함 ㅠ
+
 
 ## **일반 회원가입**
 <img width="648" alt="스크린샷 2021-10-04 오후 10 57 59" src="https://user-images.githubusercontent.com/79203932/135867098-d8508056-a8f9-4176-9119-93e916af9e19.png">

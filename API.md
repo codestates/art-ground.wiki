@@ -50,10 +50,13 @@ https://art-ground.gitbook.io/art-ground/
 <img width="595" alt="스크린샷 2021-10-04 오후 11 02 34" src="https://user-images.githubusercontent.com/79203932/135867048-01245213-f21a-4ea3-a2fc-d56fa984d2eb.png">
 
 
-
-## **리뷰 상세 페이지**
+## **전시 좋아요 해제**
 <img width="592" alt="스크린샷 2021-10-04 오후 11 03 53" src="https://user-images.githubusercontent.com/79203932/135867046-0fdc41e1-c565-41f0-a0c7-4434210fc74d.png">
 <img width="593" alt="스크린샷 2021-10-04 오후 11 04 03" src="https://user-images.githubusercontent.com/79203932/135867044-98b56514-d90b-4d18-b0d0-11a34b860a75.png">
+
+
+## **리뷰 상세 페이지**
+
 
 
 

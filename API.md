@@ -56,20 +56,21 @@ https://art-ground.gitbook.io/art-ground/
 
 
 ## **리뷰 상세 페이지**
-
-
-
-
-## **리뷰 쓰기**
 <img width="594" alt="스크린샷 2021-10-04 오후 11 04 14" src="https://user-images.githubusercontent.com/79203932/135867042-87989e0b-a4ce-4cab-9966-d44cbf92f24b.png">
 <img width="582" alt="스크린샷 2021-10-04 오후 11 04 24" src="https://user-images.githubusercontent.com/79203932/135867040-9528da47-5148-4fa0-99d8-21a73a200beb.png">
 
 
 
-## **내가 찜한 전시회 불러오기**
+## **리뷰 쓰기**
 <img width="594" alt="스크린샷 2021-10-04 오후 11 04 35" src="https://user-images.githubusercontent.com/79203932/135867037-1fecb0b5-37ad-4e33-aafe-62bf617be1fc.png">
-## **내 전시 불러오기**
 <img width="584" alt="스크린샷 2021-10-04 오후 11 04 44" src="https://user-images.githubusercontent.com/79203932/135867036-dea171f0-4a77-4d33-8fdb-de17a7d3a707.png">
+
+
+## **내가 찜한 전시회 불러오기**
+
+
+## **내 전시 불러오기**
+
 
 
 

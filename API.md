@@ -78,8 +78,8 @@ https://art-ground.gitbook.io/art-ground/
 
 
 ## **회원 정보 수정**
-<img width="593" alt="스크린샷 2021-10-04 오후 11 04 54" src="https://user-images.githubusercontent.com/79203932/135867033-f5b12daa-7c7c-4a69-b534-869c566da7a3.png">
-<img width="584" alt="스크린샷 2021-10-04 오후 11 05 01" src="https://user-images.githubusercontent.com/79203932/135867029-1062e558-6be1-4554-b3da-1ce7a47aef79.png">
+<img width="601" alt="스크린샷 2021-10-04 오후 11 06 24" src="https://user-images.githubusercontent.com/79203932/135867013-8bd9c71d-1695-416d-88fe-8de506150477.png">
+<img width="585" alt="스크린샷 2021-10-04 오후 11 06 37" src="https://user-images.githubusercontent.com/79203932/135867008-d58d7358-5503-404e-ab65-54be3d1e7150.png">
 
 
 
@@ -100,8 +100,7 @@ https://art-ground.gitbook.io/art-ground/
 
 
 ## **admin/전시 승인**
-<img width="601" alt="스크린샷 2021-10-04 오후 11 06 24" src="https://user-images.githubusercontent.com/79203932/135867013-8bd9c71d-1695-416d-88fe-8de506150477.png">
-<img width="585" alt="스크린샷 2021-10-04 오후 11 06 37" src="https://user-images.githubusercontent.com/79203932/135867008-d58d7358-5503-404e-ab65-54be3d1e7150.png">
+
 
 
 
@@ -113,4 +112,5 @@ https://art-ground.gitbook.io/art-ground/
 
 ## **admin/전시 종료**
 
-
+<img width="593" alt="스크린샷 2021-10-04 오후 11 04 54" src="https://user-images.githubusercontent.com/79203932/135867033-f5b12daa-7c7c-4a69-b534-869c566da7a3.png">
+<img width="584" alt="스크린샷 2021-10-04 오후 11 05 01" src="https://user-images.githubusercontent.com/79203932/135867029-1062e558-6be1-4554-b3da-1ce7a47aef79.png">

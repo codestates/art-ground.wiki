@@ -109,12 +109,13 @@ https://art-ground.gitbook.io/art-ground/
 
 
 # **admin/전시 승인**
-<img width="644" alt="스크린샷 2021-10-04 오후 5 47 56" src="https://user-images.githubusercontent.com/79203932/135824879-ad4bee5a-c023-4b3b-afa5-cb4547b19bf5.png">
+<img width="630" alt="스크린샷 2021-10-04 오후 5 45 26" src="https://user-images.githubusercontent.com/79203932/135824890-5918d3d6-a186-48e5-ac4c-34718d2c3f76.png">
+
 
 # **admin/리뷰 삭제**
 <img width="641" alt="스크린샷 2021-10-04 오후 5 48 05" src="https://user-images.githubusercontent.com/79203932/135825039-dd492250-43b1-4815-ac9a-38a098cbb080.png">
 
-<img width="630" alt="스크린샷 2021-10-04 오후 5 45 26" src="https://user-images.githubusercontent.com/79203932/135824890-5918d3d6-a186-48e5-ac4c-34718d2c3f76.png">
+<img width="644" alt="스크린샷 2021-10-04 오후 5 47 56" src="https://user-images.githubusercontent.com/79203932/135824879-ad4bee5a-c023-4b3b-afa5-cb4547b19bf5.png">
 
 
 # **admin/전시 종료**

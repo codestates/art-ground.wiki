@@ -66,6 +66,11 @@ https://art-ground.gitbook.io/art-ground/
 <img width="584" alt="스크린샷 2021-10-04 오후 11 04 44" src="https://user-images.githubusercontent.com/79203932/135867036-dea171f0-4a77-4d33-8fdb-de17a7d3a707.png">
 
 
+## **회원 정보 불러오기**
+<img width="593" alt="스크린샷 2021-10-04 오후 11 05 11" src="https://user-images.githubusercontent.com/79203932/135867028-6059a071-8f4e-42e0-b0e8-e4d1407a60ac.png">
+<img width="591" alt="스크린샷 2021-10-04 오후 11 05 26" src="https://user-images.githubusercontent.com/79203932/135867023-3a8ab7f3-20dc-42db-adb3-dce7f3e4b851.png">
+
+
 ## **내가 찜한 전시회 불러오기**
 <img width="594" alt="스크린샷 2021-10-04 오후 11 05 36" src="https://user-images.githubusercontent.com/79203932/135867021-2e172349-19b9-4a6c-871d-d1d8eb0ceea0.png">
 <img width="401" alt="스크린샷 2021-10-04 오후 11 05 46" src="https://user-images.githubusercontent.com/79203932/135867019-4f20dee7-42fb-4c36-b815-ba84d842139d.png">
@@ -84,9 +89,8 @@ https://art-ground.gitbook.io/art-ground/
 
 
 ## **회원 비밀번호 수정**
-<img width="593" alt="스크린샷 2021-10-04 오후 11 05 11" src="https://user-images.githubusercontent.com/79203932/135867028-6059a071-8f4e-42e0-b0e8-e4d1407a60ac.png">
-<img width="591" alt="스크린샷 2021-10-04 오후 11 05 26" src="https://user-images.githubusercontent.com/79203932/135867023-3a8ab7f3-20dc-42db-adb3-dce7f3e4b851.png">
-
+<img width="603" alt="스크린샷 2021-10-04 오후 11 06 47" src="https://user-images.githubusercontent.com/79203932/135867005-6ea239a9-506b-462a-a34d-a7d1220234d7.png">
+<img width="589" alt="스크린샷 2021-10-04 오후 11 06 53" src="https://user-images.githubusercontent.com/79203932/135867004-a93fdc21-af2c-4231-83cb-d289a878d44d.png">
 
 
 ## **회원 탈퇴**
@@ -105,8 +109,7 @@ https://art-ground.gitbook.io/art-ground/
 
 
 ## **admin/리뷰 삭제**
-<img width="603" alt="스크린샷 2021-10-04 오후 11 06 47" src="https://user-images.githubusercontent.com/79203932/135867005-6ea239a9-506b-462a-a34d-a7d1220234d7.png">
-<img width="589" alt="스크린샷 2021-10-04 오후 11 06 53" src="https://user-images.githubusercontent.com/79203932/135867004-a93fdc21-af2c-4231-83cb-d289a878d44d.png">
+
 
 
 

@@ -72,7 +72,8 @@ https://art-ground.gitbook.io/art-ground/
 
 
 ## **내 전시 불러오기**
-
+<img width="605" alt="스크린샷 2021-10-04 오후 11 05 59" src="https://user-images.githubusercontent.com/79203932/135867018-fd52b224-c1d9-4f8e-9b45-03274efee80e.png">
+<img width="521" alt="스크린샷 2021-10-04 오후 11 06 12" src="https://user-images.githubusercontent.com/79203932/135867016-f9a67bf8-c398-4eab-bcaa-02efdb5ca73b.png">
 
 
 
@@ -94,8 +95,7 @@ https://art-ground.gitbook.io/art-ground/
 
 
 ## **admin/전체 리뷰 조회**
-<img width="605" alt="스크린샷 2021-10-04 오후 11 05 59" src="https://user-images.githubusercontent.com/79203932/135867018-fd52b224-c1d9-4f8e-9b45-03274efee80e.png">
-<img width="521" alt="스크린샷 2021-10-04 오후 11 06 12" src="https://user-images.githubusercontent.com/79203932/135867016-f9a67bf8-c398-4eab-bcaa-02efdb5ca73b.png">
+
 
 
 

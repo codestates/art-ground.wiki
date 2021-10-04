@@ -91,9 +91,9 @@ https://art-ground.gitbook.io/art-ground/
 
 
 # **회원 비밀번호 수정**
-<img width="625" alt="스크린샷 2021-10-04 오후 5 44 35" src="https://user-images.githubusercontent.com/79203932/135824657-8edec8ab-b595-4984-b077-6c4baa985d87.png">
-
 <img width="640" alt="스크린샷 2021-10-04 오후 5 44 14" src="https://user-images.githubusercontent.com/79203932/135824672-eee9aa6f-5a6a-4325-a0f4-9d424adcbfb2.png">
+
+<img width="625" alt="스크린샷 2021-10-04 오후 5 44 35" src="https://user-images.githubusercontent.com/79203932/135824657-8edec8ab-b595-4984-b077-6c4baa985d87.png">
 
 
 # **회원 탈퇴**

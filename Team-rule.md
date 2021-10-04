@@ -4,6 +4,8 @@
 
 node 14.17.5 LTS /  npm 6.14.14
 
+code convention: semi-standard
+
 ### 2. 커밋 규칙
 
 아래 링크 내용 참고
@@ -20,7 +22,6 @@ node 14.17.5 LTS /  npm 6.14.14
 - Issue Card
 - Issue Card Title 형식 : [Task] 태스크 내용 / assignee 이름
 > 
-
 
 
 ### 5. **branch 이름 형식 -**

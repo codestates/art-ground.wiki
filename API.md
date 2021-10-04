@@ -67,6 +67,8 @@ https://art-ground.gitbook.io/art-ground/
 
 
 ## **내가 찜한 전시회 불러오기**
+<img width="594" alt="스크린샷 2021-10-04 오후 11 05 36" src="https://user-images.githubusercontent.com/79203932/135867021-2e172349-19b9-4a6c-871d-d1d8eb0ceea0.png">
+<img width="401" alt="스크린샷 2021-10-04 오후 11 05 46" src="https://user-images.githubusercontent.com/79203932/135867019-4f20dee7-42fb-4c36-b815-ba84d842139d.png">
 
 
 ## **내 전시 불러오기**
@@ -87,8 +89,7 @@ https://art-ground.gitbook.io/art-ground/
 
 
 ## **회원 탈퇴**
-<img width="594" alt="스크린샷 2021-10-04 오후 11 05 36" src="https://user-images.githubusercontent.com/79203932/135867021-2e172349-19b9-4a6c-871d-d1d8eb0ceea0.png">
-<img width="401" alt="스크린샷 2021-10-04 오후 11 05 46" src="https://user-images.githubusercontent.com/79203932/135867019-4f20dee7-42fb-4c36-b815-ba84d842139d.png">
+
 
 
 

@@ -99,12 +99,14 @@ https://art-ground.gitbook.io/art-ground/
 
 
 ## **회원 탈퇴**
-
+<img width="588" alt="스크린샷 2021-10-04 오후 11 07 11" src="https://user-images.githubusercontent.com/79203932/135867000-431a9d1b-dc0d-4643-be8f-7ba6a5348ed5.png">
+<img width="596" alt="스크린샷 2021-10-04 오후 11 07 00" src="https://user-images.githubusercontent.com/79203932/135867001-bbd1cb01-f04f-4706-9fd5-0dacbddfb442.png">
 
 
 
 ## **admin/전체 리뷰 조회**
-
+<img width="594" alt="스크린샷 2021-10-04 오후 11 07 30" src="https://user-images.githubusercontent.com/79203932/135866996-86213ae1-f58e-4a79-ac79-08b675270426.png">
+<img width="592" alt="스크린샷 2021-10-04 오후 11 07 21" src="https://user-images.githubusercontent.com/79203932/135866997-af0ed70d-3af9-4185-a969-339c11e574d5.png">
 
 
 

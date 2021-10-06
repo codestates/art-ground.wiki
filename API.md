@@ -10,9 +10,7 @@ https://art-ground.gitbook.io/art-ground/
   <details>
   <summary>## **일반 회원가입**</summary>
     <img width="648" alt="스크린샷 2021-10-04 오후 10 57 59" src="https://user-images.githubusercontent.com/79203932/135867098-d8508056-a8f9-4176-9119-93e916af9e19.png">
-
-    <img width="631" alt="스크린샷 2021-10-04 오후 10 58 09" src="https://user-images.githubusercontent.com/79203932/135867094-bc7d4ecd-0a07- 
-    41d9-8d80-42e1e48a8a59.png">
+    <img width="631" alt="스크린샷 2021-10-04 오후 10 58 09" src="https://user-images.githubusercontent.com/79203932/135867094-bc7d4ecd-0a07-41d9-8d80-42e1e48a8a59.png">
   </details>
   
   <details>

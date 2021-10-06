@@ -33,7 +33,7 @@ https://art-ground.io/
 ![image](https://images.velog.io/images/devjade/post/c83fbc78-0c8f-4fc0-a73a-c421925b24b2/Art%20Ground2.jpg)
 
 
-## 👨‍👧‍👧Team Pickme
+## 👨‍👧‍👧Team Klassiker
 | 이름(깃헙링크) | Position & Role|
 | ------- | ----- |
 | [문순려(팀장)](https://github.com/Sunryeo) | 💻 Back-end|

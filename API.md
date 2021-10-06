@@ -152,8 +152,8 @@ https://art-ground.gitbook.io/art-ground/
 
    <details>
     <summary>admin/전체 리뷰 조회</summary>
-    <img width="594" alt="스크린샷 2021-10-04 오후 11 07 30" src="https://user-images.githubusercontent.com/79203932/135866996-86213ae1-f58e-4a79-ac79-08b675270426.png">
     <img width="592" alt="스크린샷 2021-10-04 오후 11 07 21" src="https://user-images.githubusercontent.com/79203932/135866997-af0ed70d-3af9-4185-a969-339c11e574d5.png">
+    <img width="594" alt="스크린샷 2021-10-04 오후 11 07 30" src="https://user-images.githubusercontent.com/79203932/135866996-86213ae1-f58e-4a79-ac79-08b675270426.png">
    </details>
 
    <details>

@@ -3,41 +3,136 @@
 https://art-ground.gitbook.io/art-ground/
 
 
-## **일반 회원가입**
-<img width="648" alt="스크린샷 2021-10-04 오후 10 57 59" src="https://user-images.githubusercontent.com/79203932/135867098-d8508056-a8f9-4176-9119-93e916af9e19.png">
-<img width="631" alt="스크린샷 2021-10-04 오후 10 58 09" src="https://user-images.githubusercontent.com/79203932/135867094-bc7d4ecd-0a07-41d9-8d80-42e1e48a8a59.png">
+<details>
+  <summary>## **회원 가입 및 로그인 관련 api**</summary>
+  
+  <details>
+  <summary>## **일반 회원가입**</summary>
+    <img width="648" alt="스크린샷 2021-10-04 오후 10 57 59" src="https://user-images.githubusercontent.com/79203932/135867098-d8508056-a8f9- 
+    4176-9119-93e916af9e19.png">
+    <img width="631" alt="스크린샷 2021-10-04 오후 10 58 09" src="https://user-images.githubusercontent.com/79203932/135867094-bc7d4ecd-0a07- 
+    41d9-8d80-42e1e48a8a59.png">
+  </details>
+  
+  <details>
+  <summary>## **작가 회원가입**</summary>
+    <img width="653" alt="스크린샷 2021-10-04 오후 10 58 40" src="https://user-images.githubusercontent.com/79203932/135867092-f843f3f6-5ecf- 
+    45b8-b73b-d435c250baaa.png">
+    <img width="631" alt="스크린샷 2021-10-04 오후 10 58 58" src="https://user-images.githubusercontent.com/79203932/135867091-663e7e74-30dc- 
+    4604-b1a0-38cc28f3e62d.png">
+  </details>
+  
+  <details>
+  <summary>## **로그인**</summary>
+    <img width="636" alt="스크린샷 2021-10-04 오후 10 59 08" src="https://user-images.githubusercontent.com/79203932/135867088-3a586c3e-481f- 
+    4cf7-b22c-8d7002e6a494.png">
+    <img width="633" alt="스크린샷 2021-10-04 오후 10 59 21" src="https://user-images.githubusercontent.com/79203932/135867084-2a4f96fa-fcab- 
+    4db1-8e0e-5f0e1ceb43cb.png">
+  </details>
+
+  <details>
+  <summary>## **로그아웃**</summary>
+   <img width="646" alt="스크린샷 2021-10-04 오후 10 59 50" src="https://user-images.githubusercontent.com/79203932/135867081-ee4c971e-1845- 
+   4751-9a0e-dc934a9859b1.png">
+   <img width="643" alt="스크린샷 2021-10-04 오후 10 59 59" src="https://user-images.githubusercontent.com/79203932/135867074-10c3c303-b808- 
+   42f7-a0b9-87843a3c7771.png">
+  </details>
+  
+  <details>
+  <summary>## **카카오 로그인**</summary>
+   <img width="650" alt="스크린샷 2021-10-04 오후 11 00 38" src="https://user-images.githubusercontent.com/79203932/135867069-303b66b5-35f3- 
+   4248-92a2-58cf3bbd46d3.png">
+   <img width="628" alt="스크린샷 2021-10-04 오후 11 00 47" src="https://user-images.githubusercontent.com/79203932/135867068-4ff78d92-29a6- 
+   451a-af76-176d723149fd.png">
+   <img width="640" alt="스크린샷 2021-10-04 오후 11 00 10" src="https://user-images.githubusercontent.com/79203932/135867073-038421fc-bdc4- 
+   4aec-aa59-49e796f4b760.png">
+   <img width="626" alt="스크린샷 2021-10-04 오후 11 00 22" src="https://user-images.githubusercontent.com/79203932/135867071-8311c9da-1e86- 
+   465b-9e91-1399478d01da.png">
+  </details>
+
+  <details>
+  <summary>## **구글 로그인** -> 수정 필요</summary>
+   <img width="643" alt="스크린샷 2021-10-04 오후 11 01 06" src="https://user-images.githubusercontent.com/79203932/135867064-ed1b257a-b611- 
+   4cf6-9422-775285496962.png">
+   <img width="639" alt="스크린샷 2021-10-04 오후 11 01 17" src="https://user-images.githubusercontent.com/79203932/135867061-8fbc0a22-3bee- 
+   4dd9-8b18-7e52cb901013.png">
+  </details>
+
+</details>
+
+---
+
+<details>
+  <summary>## **전시 관련 api**</summary>
+  
+  <details>
+  <summary>## **전체 전시 불러오기**</summary>
+   <img width="635" alt="스크린샷 2021-10-04 오후 11 01 28" src="https://user-images.githubusercontent.com/79203932/135867058-73b6a122-1faf- 
+   4abf-83c8-76d1417e2115.png">
+   <img width="403" alt="스크린샷 2021-10-04 오후 11 01 44" src="https://user-images.githubusercontent.com/79203932/135867057-8c7ef401-a1c8- 
+   400d-a77c-37d40046c64a.png">
+  </details>
+  
+  <details>
+  <summary></summary>
+   
+  </details>
+  
+</details>
+
+---
+
+<details>
+  <summary> Gallery 페이지 </summary>
+
+  <details>
+  <summary> 전시 신청 </summary>
+    <img width="727" src=""/>
+  </details>
+  
+  <details>
+  <summary> 전시회 조회(standard/premium) </summary>
+    <img width="727" src=""/>
+  </details>
+  
+  <details>
+  <summary> 전시회 카테고리 필터링 및 정렬 </summary>
+    <img width="727" src=""/>
+  </details>
+  
+  <details>
+  <summary> 전시회 찜하기/찜하기 해제 </summary>
+    <img width="727" src=""/>
+  </details>
+
+  
+</details>
+
+---
+
+<details>
+ <summary>Review 페이지</summary>
+  
+  <details>
+   <summary>전시회 검색</summary>
+    <img width="727" src=""/>
+  </details>
+  
+  <details>
+   <summary>전시회 정렬</summary>
+    <img width="727" src=""/>
+  </details>
+  
+  <details>
+   <summary>리뷰 등록 및 삭제</summary>
+    <img width="727" src=""/>
+  </details>
+  
+</details>
 
 
-## **작가 회원가입**
-<img width="653" alt="스크린샷 2021-10-04 오후 10 58 40" src="https://user-images.githubusercontent.com/79203932/135867092-f843f3f6-5ecf-45b8-b73b-d435c250baaa.png">
-<img width="631" alt="스크린샷 2021-10-04 오후 10 58 58" src="https://user-images.githubusercontent.com/79203932/135867091-663e7e74-30dc-4604-b1a0-38cc28f3e62d.png">
 
 
-## **로그인**
-<img width="636" alt="스크린샷 2021-10-04 오후 10 59 08" src="https://user-images.githubusercontent.com/79203932/135867088-3a586c3e-481f-4cf7-b22c-8d7002e6a494.png">
-<img width="633" alt="스크린샷 2021-10-04 오후 10 59 21" src="https://user-images.githubusercontent.com/79203932/135867084-2a4f96fa-fcab-4db1-8e0e-5f0e1ceb43cb.png">
-
-
-## **로그아웃**
-<img width="646" alt="스크린샷 2021-10-04 오후 10 59 50" src="https://user-images.githubusercontent.com/79203932/135867081-ee4c971e-1845-4751-9a0e-dc934a9859b1.png">
-<img width="643" alt="스크린샷 2021-10-04 오후 10 59 59" src="https://user-images.githubusercontent.com/79203932/135867074-10c3c303-b808-42f7-a0b9-87843a3c7771.png">
-
-
-## **카카오 로그인**
-<img width="650" alt="스크린샷 2021-10-04 오후 11 00 38" src="https://user-images.githubusercontent.com/79203932/135867069-303b66b5-35f3-4248-92a2-58cf3bbd46d3.png">
-<img width="628" alt="스크린샷 2021-10-04 오후 11 00 47" src="https://user-images.githubusercontent.com/79203932/135867068-4ff78d92-29a6-451a-af76-176d723149fd.png">
-<img width="640" alt="스크린샷 2021-10-04 오후 11 00 10" src="https://user-images.githubusercontent.com/79203932/135867073-038421fc-bdc4-4aec-aa59-49e796f4b760.png">
-<img width="626" alt="스크린샷 2021-10-04 오후 11 00 22" src="https://user-images.githubusercontent.com/79203932/135867071-8311c9da-1e86-465b-9e91-1399478d01da.png">
-
-
-## **구글 로그인** -> 수정 필요
-<img width="643" alt="스크린샷 2021-10-04 오후 11 01 06" src="https://user-images.githubusercontent.com/79203932/135867064-ed1b257a-b611-4cf6-9422-775285496962.png">
-<img width="639" alt="스크린샷 2021-10-04 오후 11 01 17" src="https://user-images.githubusercontent.com/79203932/135867061-8fbc0a22-3bee-4dd9-8b18-7e52cb901013.png">
-
-
-## **전체 전시 불러오기**
-<img width="635" alt="스크린샷 2021-10-04 오후 11 01 28" src="https://user-images.githubusercontent.com/79203932/135867058-73b6a122-1faf-4abf-83c8-76d1417e2115.png">
-<img width="403" alt="스크린샷 2021-10-04 오후 11 01 44" src="https://user-images.githubusercontent.com/79203932/135867057-8c7ef401-a1c8-400d-a77c-37d40046c64a.png">
 
 
 ## **전시 신청**

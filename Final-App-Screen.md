@@ -106,14 +106,17 @@
 
 <details>
  <summary>마이 페이지</summary>
-  
   <details>
-   <summary>내 정보 수정</summary>
+   <summary>내 프로필 수정</summary>
+    <img width="727" src=""/>
+  </details>
+ <details>
+   <summary>비밀번호 수정</summary>
     <img width="727" src=""/>
   </details>
   
   <details>
-   <summary>내 전시회 및 내가 찜한 전시회 조회</summary>
+   <summary>내 전시회 및 내가 찜한 전시회 조회 : 갤러리 페이지 이동</summary>
     <img width="727" src=""/>
   </details>
   
@@ -128,17 +131,22 @@
 
 <details>
  <summary>Admin 페이지</summary>
-  
+<details>
+   <summary>관리자 로그인</summary>
+    <img width="727" src=""/>
+  </details>
+   <details>
+   <summary>전시회 상태별 정렬</summary>
+    <img width="727" src=""/>
+  </details>
   <details>
    <summary>전시 승인 및 마감하기</summary>
     <img width="727" src=""/>
-    
   </details>
   
   <details>
-   <summary>댓글 삭제하기</summary>
+   <summary>댓글 조회 및 삭제하기</summary>
     <img width="727" src=""/>
-    
   </details>
   
 </details>

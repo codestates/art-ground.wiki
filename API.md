@@ -139,8 +139,8 @@ https://art-ground.gitbook.io/art-ground/
 
   <details>
    <summary>회원 탈퇴</summary>
-    <img width="588" alt="스크린샷 2021-10-04 오후 11 07 11" src="https://user-images.githubusercontent.com/79203932/135867000-431a9d1b-dc0d-4643-be8f-7ba6a5348ed5.png">
     <img width="596" alt="스크린샷 2021-10-04 오후 11 07 00" src="https://user-images.githubusercontent.com/79203932/135867001-bbd1cb01-f04f-4706-9fd5-0dacbddfb442.png">
+    <img width="588" alt="스크린샷 2021-10-04 오후 11 07 11" src="https://user-images.githubusercontent.com/79203932/135867000-431a9d1b-dc0d-4643-be8f-7ba6a5348ed5.png">
   </details>
   
 </details>

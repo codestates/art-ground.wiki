@@ -55,7 +55,7 @@ https://art-ground.gitbook.io/art-ground/
   <details>
   <summary>## **구글 로그인** -> 수정 필요</summary>
    <img width="643" alt="스크린샷 2021-10-04 오후 11 01 06" src="https://user-images.githubusercontent.com/79203932/135867064-ed1b257a-b611- 
-   4cf6-9422-775285496962.png">
+   4cf6-9422-775285496962.png"/>
    <img width="639" alt="스크린샷 2021-10-04 오후 11 01 17" src="https://user-images.githubusercontent.com/79203932/135867061-8fbc0a22-3bee- 
    4dd9-8b18-7e52cb901013.png">
   </details>

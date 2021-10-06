@@ -32,10 +32,10 @@ https://art-ground.gitbook.io/art-ground/
   
   <details>
   <summary>카카오 로그인</summary>
-   <img width="650" alt="스크린샷 2021-10-04 오후 11 00 38" src="https://user-images.githubusercontent.com/79203932/135867069-303b66b5-35f3-4248-92a2-58cf3bbd46d3.png">
-   <img width="628" alt="스크린샷 2021-10-04 오후 11 00 47" src="https://user-images.githubusercontent.com/79203932/135867068-4ff78d92-29a6-451a-af76-176d723149fd.png">
    <img width="640" alt="스크린샷 2021-10-04 오후 11 00 10" src="https://user-images.githubusercontent.com/79203932/135867073-038421fc-bdc4-4aec-aa59-49e796f4b760.png">
    <img width="626" alt="스크린샷 2021-10-04 오후 11 00 22" src="https://user-images.githubusercontent.com/79203932/135867071-8311c9da-1e86-465b-9e91-1399478d01da.png">
+   <img width="650" alt="스크린샷 2021-10-04 오후 11 00 38" src="https://user-images.githubusercontent.com/79203932/135867069-303b66b5-35f3-4248-92a2-58cf3bbd46d3.png">
+   <img width="628" alt="스크린샷 2021-10-04 오후 11 00 47" src="https://user-images.githubusercontent.com/79203932/135867068-4ff78d92-29a6-451a-af76-176d723149fd.png">
   </details>
 
   <details>

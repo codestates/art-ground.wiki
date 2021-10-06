@@ -4,7 +4,7 @@ https://art-ground.gitbook.io/art-ground/
 
 
 <details>
-  <summary>## **회원 가입 및 로그인 관련 api**</summary>
+  <summary>**회원 가입 및 로그인 관련 api**</summary>
 
   <details>
   <summary>## **일반 회원가입**</summary>

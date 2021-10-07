@@ -8,10 +8,11 @@ Wireframe: https://miro.com/app/board/o9J_ly-iHUg=/ (miro링크)
 ![](https://images.velog.io/images/beablessing/post/15dd020f-26b6-4a22-8cfd-a9bcc90e3db1/Art%20Ground%20-%20Frame%205.jpg)
 ### 로그인
 ![](https://images.velog.io/images/beablessing/post/885a3773-72dd-40a4-99bd-f1c2b40d7a4b/Art%20Ground%20-%20Frame%2012.jpg)
-### 갤러리
+### 갤러리(프론트)
 ![](https://images.velog.io/images/beablessing/post/f3e9c29b-e61a-4fd3-9358-f2acbd544f89/Art%20Ground%20-%20Frame%203.jpg)
 ### 갤러리디테일
-![](https://images.velog.io/images/beablessing/post/917b7bbd-97a0-4818-a8e1-581c0b58efe7/Art%20Ground%20-%20Frame%2013.jpg)
+![](https://images.velog.io/images/beablessing/post/1443fbf3-b32a-47cf-8971-0c87bf928606/Art%20Ground%20-%20Frame%2013%20(1).jpg)
+![](https://images.velog.io/images/beablessing/post/92568d52-dd6d-4252-8bcd-04045082ece5/Art%20Ground%20-%20Frame%2014.jpg)
 ### 리뷰(프론트)
 ### 리뷰디테일
 ### 전시등록

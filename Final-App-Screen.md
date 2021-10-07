@@ -116,7 +116,7 @@
 <details>
  <summary>마이 페이지</summary>
 <details>
-   <summary>내정보,찜전시회,내전시회 조회 </summary>
+   <summary>내정보 조회(인포,찜전시회,내전시회)</summary>
     <img src="https://images.velog.io/images/beablessing/post/c29d7a5c-5c69-4e81-92ad-294af3d829ab/download.gif"/>
   </details>
   <details>

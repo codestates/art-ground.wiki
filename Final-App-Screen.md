@@ -115,7 +115,10 @@
 
 <details>
  <summary>마이 페이지</summary>
-  
+<details>
+   <summary>내정보,찜전시회,내전시회 조회 </summary>
+    <img src="https://images.velog.io/images/beablessing/post/c29d7a5c-5c69-4e81-92ad-294af3d829ab/download.gif"/>
+  </details>
   <details>
    <summary>내 정보 수정(비밀번호 제외)</summary>
     <img src="https://user-images.githubusercontent.com/79203932/136372647-bad6c81d-c8d4-4387-8020-e6c31df6f34c.gif"/>

@@ -1,7 +1,24 @@
 Wireframe: https://miro.com/app/board/o9J_ly-iHUg=/ (miro링크)
-
-![](https://images.velog.io/images/beablessing/post/cd961d07-eded-4daf-a15c-d513d0348c9c/Art%20Ground%20-%20Frame%202.jpg)
-
+### 랜딩
+### about
 ![](https://images.velog.io/images/beablessing/post/09b27953-c4c4-4a1e-abce-114282aaba15/Art%20Ground%20-%20Frame%201.jpg)
-
+### NavBar
+![](https://images.velog.io/images/beablessing/post/cd961d07-eded-4daf-a15c-d513d0348c9c/Art%20Ground%20-%20Frame%202.jpg)
+### 회원가입
+![](https://images.velog.io/images/beablessing/post/15dd020f-26b6-4a22-8cfd-a9bcc90e3db1/Art%20Ground%20-%20Frame%205.jpg)
+### 로그인
+![](https://images.velog.io/images/beablessing/post/885a3773-72dd-40a4-99bd-f1c2b40d7a4b/Art%20Ground%20-%20Frame%2012.jpg)
+### 갤러리
 ![](https://images.velog.io/images/beablessing/post/f3e9c29b-e61a-4fd3-9358-f2acbd544f89/Art%20Ground%20-%20Frame%203.jpg)
+### 갤러리디테일
+![](https://images.velog.io/images/beablessing/post/917b7bbd-97a0-4818-a8e1-581c0b58efe7/Art%20Ground%20-%20Frame%2013.jpg)
+### 리뷰(프론트)
+### 리뷰디테일
+### 전시등록
+### 마이페이지(인포)
+### 마이페이지(찜전시회,내전시회)
+### 마이인포 수정(프론트)
+### 마이인포 수정(프로필, 비밀번호)
+### 어드민(전시)
+### 어드민(리뷰)
+### 컨택트페이지

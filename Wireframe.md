@@ -19,10 +19,15 @@ Wireframe: https://miro.com/app/board/o9J_ly-iHUg=/ (miro링크)
 ### 리뷰디테일
 ![](https://images.velog.io/images/beablessing/post/d1a471c9-d6bc-4e32-9edf-c00ab56e40e2/Art%20Ground%20-%20Frame%2017.jpg)
 ### 전시등록
+![](https://images.velog.io/images/beablessing/post/c60c0cb2-821a-4ce8-87c6-e6ad413a489c/Art%20Ground%20-%20Frame%2018.jpg)
 ### 마이페이지(인포)
+![](https://images.velog.io/images/beablessing/post/377af2c5-a314-44d5-9baa-7341b1f3e6b4/Art%20Ground%20-%20Frame%2019%20(1).jpg)
 ### 마이페이지(찜전시회,내전시회)
+![](https://images.velog.io/images/beablessing/post/3a04c574-77d2-4ad7-9ae3-ead9d6101f89/Art%20Ground%20-%20Frame%2020%20(1).jpg)
 ### 마이인포 수정(프론트)
+![](https://images.velog.io/images/beablessing/post/bab0fe76-3e70-4405-bebc-49c51d45c272/Art%20Ground%20-%20Frame%2021.jpg)
 ### 마이인포 수정(프로필, 비밀번호)
+![](https://images.velog.io/images/beablessing/post/fc69602b-f4a1-4987-a2d8-7bcfbb54dedd/Art%20Ground%20-%20Frame%2022.jpg)
 ### 어드민(전시)
 ### 어드민(리뷰)
 ### 컨택트페이지

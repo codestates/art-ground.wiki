@@ -1,4 +1,5 @@
 Wireframe: https://miro.com/app/board/o9J_ly-iHUg=/ (miro링크)
+
 ### 랜딩
 ![](https://images.velog.io/images/beablessing/post/be5abbcc-db03-4651-98cf-76461034d17a/Art%20Ground%20-%20Frame%2015.jpg)
 ### about
@@ -28,6 +29,9 @@ Wireframe: https://miro.com/app/board/o9J_ly-iHUg=/ (miro링크)
 ![](https://images.velog.io/images/beablessing/post/bab0fe76-3e70-4405-bebc-49c51d45c272/Art%20Ground%20-%20Frame%2021.jpg)
 ### 마이인포 수정(프로필, 비밀번호)
 ![](https://images.velog.io/images/beablessing/post/fc69602b-f4a1-4987-a2d8-7bcfbb54dedd/Art%20Ground%20-%20Frame%2022.jpg)
-### 어드민(전시)
-### 어드민(리뷰)
+### 어드민(전시&전시)
+![](https://images.velog.io/images/beablessing/post/3ed80e93-cf31-4455-a17a-949e2a626ade/Art%20Ground%20-%20Frame%2023.jpg)
+### 어드민(전시디테일)
+![](https://images.velog.io/images/beablessing/post/8d54276b-af95-4375-9e2e-325e92f1ef54/Art%20Ground%20-%20Frame%2024.jpg)
 ### 컨택트페이지
+![](https://images.velog.io/images/beablessing/post/6e3fa087-e984-49f2-ace5-c7b1f8bb5e4e/Art%20Ground%20-%20Frame%2025.jpg)
